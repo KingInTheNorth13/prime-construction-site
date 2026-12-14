@@ -1,0 +1,1 @@
+{ "name": "Prime Construction", "short_name": "Prime", "start_url": "/", "display": "standalone", "background_color": "#0a121c", "theme_color": "#0a121c", "icons": [{ "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

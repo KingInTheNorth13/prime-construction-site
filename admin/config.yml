@@ -1,0 +1,35 @@
+# Decap CMS: a free, git-based editor at theprimeconstruction.in/admin
+# Hosted on GitHub Pages, so the backend is GitHub. Logging in at /admin needs an OAuth provider
+# (base_url) for Decap; until one is set up, edit data/projects.json directly on GitHub.
+backend:
+  name: github
+  repo: KingInTheNorth13/prime-construction-site
+  branch: main
+media_folder: "assets/img/projects"
+public_folder: "assets/img/projects"
+collections:
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - name: "projects"
+        label: "Projects"
+        file: "data/projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}} · {{fields.category}}"
+            fields:
+              - { label: "ID (lowercase-with-dashes)", name: "id", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["residential", "commercial", "interiors"] }
+              - { label: "Location", name: "location", widget: "string", default: "Hassan" }
+              - { label: "Year", name: "year", widget: "number", value_type: "int" }
+              - { label: "Built-up area (sq.ft)", name: "area_sqft", widget: "number", value_type: "int" }
+              - { label: "Type (e.g. G+1, Apartment)", name: "floors", widget: "string" }
+              - { label: "Duration", name: "duration", widget: "string" }
+              - { label: "Scope", name: "scope", widget: "list" }
+              - { label: "Summary", name: "summary", widget: "text" }
+              - { label: "Cover photo (1280px wide)", name: "cover", widget: "image" }
+              - { label: "Thumbnail (640px wide)", name: "thumb", widget: "image", required: false }
+              - { label: "Sample / placeholder?", name: "placeholder", widget: "boolean", default: false }
