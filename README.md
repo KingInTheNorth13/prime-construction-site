@@ -1,6 +1,6 @@
 # Prime Construction website
 
-Static site for **theprimeconstruction.in**. No build step: upload this folder to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages or cPanel hosting).
+Static site for **theprimeconstructions.in**. No build step: upload this folder to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages or cPanel hosting).
 
 ## What's inside
 
@@ -38,7 +38,7 @@ Events pushed to `dataLayer` (and GA4 / Meta where configured): `generate_lead` 
 
 ## Editing the portfolio
 
-- **Without code:** deploy on Netlify, enable Identity and Git Gateway, invite the editor, then use `theprimeconstruction.in/admin`.
+- **Without code:** deploy on Netlify, enable Identity and Git Gateway, invite the editor, then use `theprimeconstructions.in/admin`.
 - **By hand:** copy a block in `data/projects.json`, change the text and image paths. `category` must be `residential`, `commercial` or `interiors`. Cards, filters, counts and the project popup update automatically.
 
 ## Performance notes

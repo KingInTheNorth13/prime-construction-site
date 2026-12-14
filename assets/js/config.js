@@ -11,7 +11,7 @@ window.PRIME_CONFIG = {
     phoneDisplay: "+91 00000 00000",        // PLACEHOLDER
     phoneE164: "+910000000000",             // PLACEHOLDER (used for tel: links)
     whatsapp: "910000000000",               // PLACEHOLDER (country code + number, no +)
-    email: "hello@theprimeconstruction.in", // PLACEHOLDER mailbox
+    email: "hello@theprimeconstructions.in", // PLACEHOLDER mailbox
     street: "Hosaline Road",
     city: "Hassan",
     state: "Karnataka",

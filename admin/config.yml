@@ -1,4 +1,4 @@
-# Decap CMS: a free, git-based editor at theprimeconstruction.in/admin
+# Decap CMS: a free, git-based editor at theprimeconstructions.in/admin
 # Hosted on GitHub Pages, so the backend is GitHub. Logging in at /admin needs an OAuth provider
 # (base_url) for Decap; until one is set up, edit data/projects.json directly on GitHub.
 backend:
